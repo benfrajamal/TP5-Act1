@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="conversionClient">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TP5_Activite5_1/conversionClient.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

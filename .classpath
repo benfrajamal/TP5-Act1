@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="TP5_Activite5_1/TP5_Activite5_1/RMIConversion_Client/src"/>
+	<classpathentry kind="src" path="TP5_Activite5_1/TP5_Activite5_1/RMIConvertion_Server/src"/>
+	<classpathentry kind="lib" path="TP5_Activite5_1/TP5_Activite5_1/conversionClient.jar"/>
+	<classpathentry kind="lib" path="TP5_Activite5_1/TP5_Activite5_1/out/artifacts/conversionClient/conversionClient.jar"/>
+	<classpathentry kind="output" path="TP5_Activite5_1/TP5_Activite5_1/client-jar"/>
+</classpath>
